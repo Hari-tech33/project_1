@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel = "stylesheet" type="text/css" href="{% static 'style.css' %}">
+</head>
+<body>
+    
+    <h1 class="say">My Image Gallery</h1>
+    
+    <figure>
+        <img class="car" src="{% static 'car.jpg' %}" alt="">
+        <figcaption>A perfect car.</figcaption>
+
+        <img class="car1" src="{% static 'car1.jpg' %}" alt="">
+        <figcaption>A nice car</figcaption>
+
+        <img class="car2" src="{% static 'car2.jpg' %}" alt="">
+        <figcaption>super car</figcaption>
+    </figure>
+
+</body>
+</html>
